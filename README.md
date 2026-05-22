@@ -1,4 +1,12 @@
 ## Hi there 👋
+I'm Fitria Salma
+(she/her)
+
+🌱 I’m currently learning Front-end Web Programming
+<br>
+📫 How to reach me: fitriasalmafourth@gmail.com
+<br>
+😄 Mutual on IG? Kama_1029
 
 <!--
 **FitriaSalma/fitriasalma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
