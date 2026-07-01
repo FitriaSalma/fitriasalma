@@ -6,6 +6,8 @@ I'm Fitria Salma
 <br>
 📫 How to reach me: fitriasalmafourth@gmail.com
 <br>
+⚡ Let's connect on LinkedIn! linkedin.com/in/fitriasalma1029
+<br>
 😄 Mutual on IG? Kama_1029
 
 <!--
